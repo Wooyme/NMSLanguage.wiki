@@ -10,7 +10,11 @@ run in command line
 nmsl helloworld.nmsl
 ```
 
-*Linux & MacOS only*
+**Linux & MacOS only**
+
+run in command line  
+
+*read from stdin*
 ```
 nmsl <<< '
 fn main(){
