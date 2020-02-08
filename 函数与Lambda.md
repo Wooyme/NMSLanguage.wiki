@@ -32,7 +32,27 @@ fn doSomething(x,y,callback){
 }
 ...
 c = doSomething(1,2,a); // c = 3;
+//lambda作用域
+a = 1;
+b = {x:1,y:2};
+c = {:
+  println(a); 
+  println(b.x+b.y);
+  a = 2;
+  b.x = 2;
+};
+c();
+println(a);
+println(b.x);
 ```
+打印结果为:
+```
+1
+3
+1
+2
+```
+因为lambda中的上下文是从外部上下文中复制的，及重新赋值lambda中的变量不会影响外部，但是对于外部数组和组合的修改是有效的。
 ## 在组合中使用Lambda
 娜美通过在组合中使用lambda来实现类似面向对象的功能
 ```
