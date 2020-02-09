@@ -1,1 +1,1 @@
-Welcome to the NMSL wiki!
+Welcome to the Native mind specialize language wiki!
