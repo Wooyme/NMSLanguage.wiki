@@ -1,1 +1,1 @@
-Welcome to the Native mind specialize language wiki!
+Welcome to the ZW language wiki!
